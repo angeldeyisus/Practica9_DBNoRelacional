@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404200199787",
+    "project_id": "practica9-23121",
+    "storage_bucket": "practica9-23121.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404200199787:android:195892ea70292233de032e",
+        "android_client_info": {
+          "package_name": "santos.angel.practica9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSe6gMo5AGwltlLUHbUygvt9z0Cywc69Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
